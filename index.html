@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+    <header>
+        
+        <div class="hero-container">
+                <div class="glow  glow-purple"></div>
+                <div class="glow  glow-blue"></div>
+                <div id="points"></div>
+            
+          <div class="hero">
+
+            <div class="sign ">
+                <span>✦ Day 1 of my journey</span>
+            </div>
+             <h1 class="h-hero">Building the<br><span>web, one line</span><br> at a time.</h1>
+
+             <p class="p-hero">This is my first website — a small but real step into the world <br>of web development. Every great developer started exactly  here.</p>
+          </div>
+          <div class="icons">
+            <a href="https://me-portal.qureo.education/login" target="_blank" class="btn learning-button ">
+            Start Learning
+            </a>
+
+            <button class="goal-button" id="goal-button">
+                Set my goal
+            </button>
+
+
+            
+          </div> 
+        </div>
+    </header>
+
+    <section>
+        <div class="about-section">
+            <div class="text-section" data-aos="fade-left" data-aos-duration="1000">
+                <p class="am"> About Me</p>
+               <h3>I'm learning how to build web pages.</h3>
+               <p class="p-section">
+                   HTML is the skeleton of every website you've ever visited.
+                   I'm starting with the fundamentals and building from the ground up — one tag at a time.
+               </p>
+
+            </div>
+            
+            <div class="skills-section" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <span class="skills-items">HTML</span>
+                <span class="skills-items">CSS</span>
+                <span class="skills-items">JavaScript</span>
+                <span class="skills-items">Curiosity ✦</span>
+            </div>
+           <div class="bar-section" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+             <div class="text-bar">
+                <h5>HTML</h5>
+                <span>80%</span>
+            </div>
+            <div class="progress">
+            <div class="progress-bar" style="width: 80%;"></div>
+            </div>
+
+            <div class="text-bar">
+                <h5>CSS</h5>
+                <span>60%</span>
+            </div>
+            <div class="progress">
+            <div class="progress-bar" style="width: 60%;"></div>
+            </div>
+
+            <div class="text-bar">
+                <h5>JavaScript</h5>
+                <span>40%</span>
+            </div>
+            <div class="progress">
+            <div class="progress-bar" style="width: 40%;"></div>
+            </div>
+
+            <div class="text-bar">
+                <h5>Building Projects</h5>
+                <span>30%</span>
+            </div>
+            <div class="progress">
+            <div class="progress-bar" style="width: 30%;"></div>
+            </div>
+
+           </div>
+            
+        </div>
+     </section>
+
+        <section>
+            <div class="roadmap-section" data-aos="fade-up" data-aos-duration="1000">
+                <h3 class="h-roadmap">My learning roadmap</h3>
+                <p class="p-roadmap">Every step forward is a win.</p>
+            <div class="cards-section">
+                <div class="card" data-aos="fade-up" data-aos-duration="100">
+                    <span>🧱</span>
+                    <h5> Master HTML</h5>
+                    <p>Structure the web with semantic tags and solid foundations.</p>
+                </div>
+
+                 <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <span>🎨</span>
+                    <h5> Style with CSS</h5>
+                    <p>Make things beautiful. Layouts, animations, responsive design.</p>
+                </div>
+
+                 <div class="card" data-aos="fade-up" data-aos-duration="300">
+                    <span>⚡</span>
+                    <h5>Add JavaScript</h5>
+                    <p>Bring pages to life with interactivity and dynamic logic.</p>
+                </div>
+
+                 <div class="card" data-aos="fade-up" data-aos-duration="400">
+                    <span>🚀</span>
+                    <h5>Ship Projects</h5>
+                    <p>Build real things, publish them, share them with the world.</p>
+                </div>
+            </div>
+
+            </div>
+        </section>
+        
+
+    <div class="form-start" id="form-section">
+          <div class="glow glow-purple glow-left"></div>
+          <div class="glow glow-blue glow-right" ></div>
+        <div class="text-form" data-aos="fade-up" data-aos-duration="1000">
+                <p class="start-text p-2">Get Started</p>
+                <h3 class=" p-3">What's your goal?</h3>
+                <p class="start-p mb-4">Tell me a bit about yourself and what you want to build. The journey starts with a single form submit.</p>
+        </div>
+             <div class="form-items" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
+                <form class="form-label">
+                    <div class="group">
+                       <label class="mb-2" for="name-input">Your Name</label>
+                       <input type="text" placeholder="Enter your name" class="input-form mb-3"  id="name-input"> 
+                    </div>
+
+                    <label class="mb-2" for="goal-input">
+                        Your Learning Goal
+                    </label>
+                    <input type="text" placeholder="Enter your goal" class="input-form mb-2" id="goal-input">
+                    <button type="submit" class="btn form-button mt-4" id="submit-button">Save My Goal →</button>
+                </form>
+
+                <p id="message"></p>
+                <p id="mistake-message"></p>
+             </div>
+            </div>
+
+            <footer>
+                <p>
+                  Crafted with 💜 by Esraa Kamal<br>
+                  © 2026 All Rights Reserved.
+                </p>
+            </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration:1000,
+    });
+
+</script>
+<script src="for.js"></script>
+</body>
+</html>
